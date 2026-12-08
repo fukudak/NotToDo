@@ -1,0 +1,20 @@
+#bizbon-analytics {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 100;
+  inset: auto auto max(.75rem, env(safe-area-inset-bottom)) .75rem;
+  inline-size: max-content;
+  max-inline-size: calc(100vw - 1.5rem);
+  padding: .55rem .75rem;
+  border: 1px solid #cdd3df;
+  border-radius: .75rem;
+  background: #fff;
+  color: #233044;
+  font: 400 .85rem/1.5 system-ui, sans-serif;
+}
+#bizbon-analytics summary { cursor: pointer; font-weight: 650; }
+#bizbon-analytics p { max-inline-size: 25rem; margin: .45rem 0 0; }
+#bizbon-analytics p:empty { display: none; }
+#bizbon-analytics button { padding: .4em .7em; cursor: pointer; font: inherit; }
+#bizbon-analytics button:disabled { cursor: default; }
+body[data-analytics-page="game"] #bizbon-analytics:not([open]) { display: none; }
